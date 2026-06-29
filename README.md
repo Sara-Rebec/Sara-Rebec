@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu me chamo Sara, mas pode me chamar de Moose! 
 
-<!--
-**Sara-Rebec/Sara-Rebec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 Formação
+- Estudante de Engenharia de Software 
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Interesses
+- Desenvolvimento de Software
+- Programação
+- Tecnologia e Inovação
+- Segurança da Informação
+- COBOL
+- Robotica
+
+## 🌱 Atualmente
+- Aprimorando meus conhecimentos em programação e engenharia de software
+- Desenvolvendo projetos acadêmicos e práticos
+
+## 🎯 Objetivo
+- Crescer profissionalmente na área de tecnologia e contribuir para o desenvolvimento de soluções que gerem impacto positivo
