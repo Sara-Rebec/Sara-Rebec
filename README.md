@@ -1,4 +1,4 @@
-# Olá, eu me chamo Sara, mas pode me chamar de Moose! 
+# Olá, eu me chamo Sara
 
 ## 🎓 Formação
 - Estudante de Engenharia de Software 
